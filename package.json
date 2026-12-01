@@ -1,0 +1,59 @@
+{
+  "name": "pi-nodecode-provider",
+  "version": "0.1.0",
+  "description": "Nodecode Cyber v1 provider extension for the Pi coding agent - 1M context, architectural Zero Data Retention, $0.009/M cached input, and live model discovery.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Foresight Labs <hi@nodecode.ai> (https://nodecode.ai/)",
+  "homepage": "https://nodecode.ai/cyber",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodecode-ai/pi-nodecode-provider.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nodecode-ai/pi-nodecode-provider/issues"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "pi-coding-agent",
+    "provider",
+    "nodecode",
+    "cyber-v1",
+    "zdr",
+    "security"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.0.0"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.7.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test tests/nodecode-provider.test.ts",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "changelogPath": ""
+  },
+  "files": [
+    "src",
+    "tests",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
