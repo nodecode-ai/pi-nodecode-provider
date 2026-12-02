@@ -1,6 +1,6 @@
 {
   "name": "pi-nodecode-provider",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Nodecode Cyber v1 provider extension for the Pi coding agent - 1M context, architectural Zero Data Retention, $0.009/M cached input, and live model discovery.",
   "type": "module",
   "license": "MIT",
