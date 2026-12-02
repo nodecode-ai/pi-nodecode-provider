@@ -22,6 +22,8 @@ Or try it for a single session without modifying settings:
 pi -e npm:pi-nodecode-provider
 ```
 
+The extension has a page in the Pi gallery: [pi.dev/packages/pi-nodecode-provider](https://pi.dev/packages/pi-nodecode-provider).
+
 ## Authenticate
 
 Create a `sk-nc-...` API key at [nodecode.ai/account/keys](https://nodecode.ai/account/keys) (or provision one programmatically via crypto/x402 with the [agent onboarding guide](https://nodecode.ai/skill.md)), then export it:
